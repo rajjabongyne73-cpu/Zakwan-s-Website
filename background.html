@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Background &amp; Achievements — Muhammad Zakwan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .site-footer {
+      text-align: center;
+      padding: 2.25rem 1.25rem 2.75rem;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="shape-sage-top-right" aria-hidden="true"></div>
+  <div class="shape-charcoal-bottom-left" aria-hidden="true"></div>
+  <div class="shape-ochre-ring" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="index.html" class="brand-monogram">
+        Zakwan<span class="monogram-star"></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="background.html" class="nav-link is-active">Background</a></li>
+        <li><a href="education.html" class="nav-link">Education</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+    </nav>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul>
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="background.html" class="nav-link is-active">Background</a></li>
+        <li><a href="education.html" class="nav-link">Education</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-banner">
+      <div class="page-kicker">
+        <span class="sparkle">✦</span> BACKGROUND &amp; ACHIEVEMENTS
+      </div>
+      <h1 class="page-heading">
+        Personal Background &amp; <em>Key Achievements.</em>
+      </h1>
+      <p class="page-lead">
+        An overview of Zakwan's personal roots, core identity, and notable sporting milestones accomplished along the way.
+      </p>
+    </section>
+
+    <section class="bento-grid-2" style="margin-bottom: 2.5rem;">
+      <!-- Bahagian Background -->
+      <article class="editorial-card">
+        <span class="card-tag">Background</span>
+        <h2 class="card-title">Who Is Muhammad Zakwan?</h2>
+        <p class="card-meta">IDENTITY • ROOTS • FOUNDATION</p>
+        <p style="margin-bottom: 0.75rem;">
+          <strong>• Full Name:</strong> Muhammad Zakwan bin Saidi
+        </p>
+        <p style="margin-bottom: 0.75rem;">
+          <strong>• Nickname:</strong> Zakwe / Zack
+        </p>
+        <p style="margin-bottom: 0.75rem;">
+          <strong>• Date of Birth:</strong> 14 November 2006
+        </p>
+        <p style="margin-bottom: 0.75rem;">
+          <strong>• Place of Origin:</strong> Kuching, Sarawak
+        </p>
+        <p>
+          <strong>• Core Values:</strong> Driven by discipline, clarity, and strategic thinking across academic, competitive, and personal pursuits.
+        </p>
+      </article>
+
+      <!-- Bahagian Achievement 1: Track & Athletics -->
+      <article class="editorial-card editorial-card--charcoal">
+        <span class="card-tag">Achievements</span>
+        <h2 class="card-title">Track &amp; Field Milestones</h2>
+        <p class="card-meta">SPRINT &amp; RELAY HONOURS</p>
+        <p style="margin-bottom: 0.75rem;">
+          <strong>• 2017 — Gold Medal (100m):</strong> First-place finish in the 100-meter sprint event.
+        </p>
+        <p style="margin-bottom: 0.75rem;">
+          <strong>• 2017 — Gold Medal (4x100m):</strong> First-place team victory in the 4x100-meter relay.
+        </p>
+        <p>
+          <strong>• 2018 — Bronze Medal (200m):</strong> Podium finish in the 200-meter sprint competition.
+        </p>
+      </article>
+
+      <!-- Bahagian Achievement 2: Team Sports -->
+      <article class="editorial-card editorial-card--berry">
+        <span class="card-tag">Achievements</span>
+        <h2 class="card-title">Team Sports &amp; Tournaments</h2>
+        <p class="card-meta">FOOTBALL &amp; FUTSAL</p>
+        <p style="margin-bottom: 0.75rem;">
+          <strong>• 2018 — Top 4 (School Football Tournament):</strong> Reached the semi-final stage in inter-school competition.
+        </p>
+        <p>
+          <strong>• 2022 — Bronze Medal (Futsal):</strong> Secured third place in competitive futsal tournament play.
+        </p>
+      </article>
+    </section>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+      <a href="education.html" class="btn-pill-charcoal">View Education &amp; Growth →</a>
+      <a href="gallery.html" class="btn-pill-outline">Browse Gallery</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    &copy; <span id="copyrightYear">2026</span> Rajja Bongyne. All rights reserved.
+  </footer>
+
+  <script>
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    mobileMenuBtn.addEventListener('click', () => mobileDrawer.classList.toggle('open'));
+
+    const copyrightYearEl = document.getElementById('copyrightYear');
+    if (copyrightYearEl) {
+      copyrightYearEl.textContent = new Date().getFullYear();
+    }
+  </script>
+</body>
+</html>

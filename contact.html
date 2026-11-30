@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Rajja Bongyne</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .btn-pill-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.78rem 1.4rem;
+      border-radius: 999px;
+      border: none;
+      background-color: #25d366;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .btn-pill-whatsapp:hover {
+      background-color: #1ebe5d;
+      transform: translateY(-1px);
+    }
+
+    .datetime-value {
+      font-size: 1rem;
+      font-weight: 600;
+      line-height: 1.5;
+      margin-top: 0.35rem;
+    }
+
+    .site-footer {
+      text-align: center;
+      padding: 2.25rem 1.25rem 2.75rem;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="shape-sage-top-right" aria-hidden="true"></div>
+  <div class="shape-charcoal-bottom-left" aria-hidden="true"></div>
+  <div class="shape-ochre-ring" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="index.html" class="brand-monogram">
+        Zakwan<span class="monogram-star"></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="background.html" class="nav-link">Background</a></li>
+        <li><a href="education.html" class="nav-link">Education</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="contact.html" class="nav-link is-active">Contact</a></li>
+      </ul>
+
+      <a href="contact.html" class="btn-pill-charcoal header-cta">
+        <span>✉</span> Contact Me
+      </a>
+
+      <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+    </nav>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul>
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="background.html" class="nav-link">Background</a></li>
+        <li><a href="education.html" class="nav-link">Education</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="contact.html" class="nav-link is-active">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn-pill-charcoal" style="width: 100%;"><span>✉</span> Contact Me</a>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-banner">
+      <div class="page-kicker">
+        <span class="sparkle"></span>
+      </div>
+      <h1 class="page-heading">
+        Let's Start a <em>Conversation.</em>
+      </h1>
+      <p class="page-lead">
+        Have a question, project idea, event plan, or friendly message? Drop a note below and Zakwan will get back to you.
+      </p>
+    </section>
+
+    <section class="bento-grid-2" style="align-items: start;">
+      <div class="editorial-card">
+        <span class="card-tag">Message Form</span>
+        <h2 class="card-title">Send a Note</h2>
+        <p class="card-meta">ALL FIELDS MARKED * ARE REQUIRED</p>
+
+        <form id="contactPageForm">
+          <div class="form-group">
+            <label class="form-label" for="fullName">Full Name *</label>
+            <input type="text" id="fullName" class="form-control" placeholder="Your name" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="emailAddress">Email Address *</label>
+            <input type="email" id="emailAddress" class="form-control" placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="topicSelect">Topic</label>
+            <select id="topicSelect" class="form-control">
+              <option value="General Hello">General Hello</option>
+              <option value="Collaboration & Projects">Collaboration &amp; Projects</option>
+              <option value="Events & Strategy">Events &amp; Strategy</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="messageBox">Message *</label>
+            <textarea id="messageBox" class="form-control" placeholder="Tell Zakwan what you have in mind..." required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-pill-berry">Send Message ✦</button>
+            <button type="button" id="whatsappBtn" class="btn-pill-whatsapp">
+              <span>💬</span> WhatsApp
+            </button>
+          </div>
+        </form>
+
+        <div id="formStatus" style="margin-top: 1rem; font-weight: 600; color: var(--berry);"></div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+        <div class="editorial-card editorial-card--sage">
+          <span class="card-tag">Direct Details</span>
+          <h3 class="card-title">Connect With Zakwan</h3>
+          <p style="margin-bottom: 1rem;">
+            Prefer direct channels or sharing a quick link? Reach out using any of the details below.
+          </p>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.94rem;">
+            <li><strong>Name:</strong> Muhammad Zakwan bin Saidi</li>
+            <li><strong>Phone:</strong> <a href="https://wa.me/60189865091" target="_blank" rel="noopener noreferrer">+60 18-986 5091</a></li>
+            <li><strong>Email:</strong> muhdzakwansaidi4@gmail.com</li>
+            <li><strong>Location:</strong> Kuching, Sarawak</li>
+          </ul>
+        </div>
+
+        <div class="editorial-card">
+          <span class="card-tag">Local Time (MYT)</span>
+          <h3 class="card-title">Current Date &amp; Time</h3>
+          <p class="datetime-value" id="liveDateTime">Loading current date &amp; time...</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    &copy; <span id="copyrightYear">2026</span> Rajja Bongyne. All rights reserved.
+  </footer>
+
+  <script>
+    const WHATSAPP_NUMBER = '60189865091';
+
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    mobileMenuBtn.addEventListener('click', () => mobileDrawer.classList.toggle('open'));
+
+    const copyrightYearEl = document.getElementById('copyrightYear');
+    if (copyrightYearEl) {
+      copyrightYearEl.textContent = new Date().getFullYear();
+    }
+
+    const liveDateTimeEl = document.getElementById('liveDateTime');
+    function updateDateTime() {
+      const now = new Date();
+      const formatted = now.toLocaleString('en-MY', {
+        timeZone: 'Asia/Kuching',
+        weekday: 'long',
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: true
+      });
+      liveDateTimeEl.textContent = formatted;
+    }
+    updateDateTime();
+    setInterval(updateDateTime, 1000);
+
+    const contactPageForm = document.getElementById('contactPageForm');
+    const whatsappBtn = document.getElementById('whatsappBtn');
+    const formStatus = document.getElementById('formStatus');
+
+    contactPageForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('fullName').value.trim();
+      const topic = document.getElementById('topicSelect').value;
+      formStatus.textContent = `Thank you, ${name}! Your "${topic}" message has been recorded.`;
+      contactPageForm.reset();
+    });
+
+    whatsappBtn.addEventListener('click', () => {
+      const name = document.getElementById('fullName').value.trim();
+      const email = document.getElementById('emailAddress').value.trim();
+      const topic = document.getElementById('topicSelect').value;
+      const message = document.getElementById('messageBox').value.trim();
+
+      const lines = ['Hi Zakwan! I found your contact page.'];
+      if (name) lines.push(`Name: ${name}`);
+      if (email) lines.push(`Email: ${email}`);
+      if (topic) lines.push(`Topic: ${topic}`);
+      if (message) lines.push(`\nMessage:\n${message}`);
+
+      const encodedText = encodeURIComponent(lines.join('\n'));
+      const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedText}`;
+
+      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+      formStatus.textContent = 'Opening WhatsApp with your message...';
+    });
+  </script>
+</body>
+</html>
